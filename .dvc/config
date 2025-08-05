@@ -1,2 +1,8 @@
 [core]
     autostage = true
+    remote = mygcsremote
+['remote "myremote"']
+    url = gdrive://1C_kMa6BLAX5HbRFzEuHyhwAeedSdWRsY
+['remote "mygcsremote"']
+    url = gs://mlops-course-lively-ace-461605-k1-unique/my-models
+    credentialpath = /home/saikalyan402/week8/MLOPS-W4/lively-ace-461605-k1-770066edc471.json
